@@ -1,0 +1,4 @@
+reveal .slides section p,
+.reveal .slides section li {
+  text-align: justify;
+}
